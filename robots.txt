@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://gken777.github.io/rabota-voditel/sitemap.xml
